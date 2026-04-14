@@ -55,6 +55,315 @@
   box-shadow: 0 14px 30px oklch(0.55 0.22 290 / 0.33);
 }
 
+.tela-login__icon-box svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.tela-login__hero-content h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2rem, 2.4vw, 2.7rem);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.tela-login__hero-content p {
+  margin-top: 1rem;
+  color: oklch(0.84 0.01 260 / 0.78);
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+
+.tela-login__stats {
+  display: flex;
+  gap: 1.7rem;
+  margin-top: 2rem;
+}
+
+.tela-login__stats article strong {
+  display: block;
+  color: oklch(0.78 0.18 290);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.5rem;
+}
+
+.tela-login__stats article span {
+  color: oklch(0.88 0.01 260 / 0.55);
+  font-size: 0.8rem;
+}
+
+.tela-login__panel {
+  flex: 1;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.8rem;
+}
+
+.tela-login__panel-content {
+  width: min(100%, 420px);
+  padding: 2.2rem 2rem;
+  border: 1px solid oklch(0.28 0.02 270 / 0.42);
+  background: oklch(0.14 0.02 270 / 0.62);
+  backdrop-filter: blur(16px);
+  border-radius: 1.2rem;
+  box-shadow: 0 20px 55px oklch(0.02 0.01 250 / 0.45), inset 0 1px 0 oklch(0.6 0.02 290 / 0.12);
+}
+
+.tela-login__brand--mobile {
+  margin-bottom: 2rem;
+}
+
+.tela-login__header h2 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2rem;
+}
+
+.tela-login__header p {
+  margin: 0.55rem 0 0;
+  color: oklch(0.62 0.015 270);
+}
+
+.tela-login__form {
+  margin-top: 1.6rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.tela-login__form label {
+  color: oklch(0.75 0.01 260);
+  font-size: 0.92rem;
+}
+
+.tela-login__form input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 2.85rem;
+  border-radius: 0.7rem;
+  border: 1px solid oklch(0.28 0.02 270);
+  background: oklch(0.18 0.02 270);
+  color: oklch(0.92 0.005 260);
+  padding: 0 0.8rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tela-login__form input:focus {
+  outline: none;
+  border-color: oklch(0.62 0.16 290);
+  box-shadow: 0 0 0 3px oklch(0.63 0.16 290 / 0.24);
+}
+
+.tela-login__password-header {
+  margin-top: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tela-login__password-wrapper {
+  position: relative;
+}
+
+.tela-login__password-wrapper input {
+  padding-right: 2.5rem;
+}
+
+.tela-login__show-password {
+  position: absolute;
+  right: 0.7rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  color: oklch(0.55 0.015 270);
+  cursor: pointer;
+}
+
+.tela-login__show-password svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.tela-login__submit {
+  margin-top: 0.7rem;
+  min-height: 2.85rem;
+  border: 0;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-family: "Space Grotesk", sans-serif;
+  background: linear-gradient(135deg, oklch(0.55 0.22 290) 0%, oklch(0.58 0.24 302) 100%);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+.tela-login__submit svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.tela-login__submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px oklch(0.57 0.2 290 / 0.4);
+  filter: brightness(1.04);
+}
+
+.tela-login__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.tela-login__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid oklch(0.98 0 0 / 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.tela-login__message {
+  margin: 0.4rem 0 0;
+  color: oklch(0.74 0.16 147);
+  font-size: 0.86rem;
+}
+
+.tela-login__footer {
+  margin-top: 1.45rem;
+}
+
+.tela-login__footer p {
+  margin: 0;
+  text-align: center;
+  color: oklch(0.55 0.015 270);
+}
+
+.tela-login__footer small {
+  display: block;
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid oklch(0.22 0.02 270);
+  text-align: center;
+  color: oklch(0.45 0.01 270);
+}
+
+.tela-login__link,
+.tela-login__terms {
+  border: 0;
+  background: transparent;
+  color: oklch(0.7 0.18 290);
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0 0 0 0.25rem;
+}
+
+.tela-login__terms {
+  color: oklch(0.6 0.12 290);
+  font-weight: 500;
+}
+
+@media (min-width: 1024px) {
+  .tela-login__hero {
+    display: flex;
+  }
+
+  .tela-login__panel {
+    max-width: 480px;
+  }
+
+  .tela-login__brand--mobile {
+    display: none;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.tela-login {
+  min-height: 100vh;
+  display: flex;
+  background: oklch(0.12 0.015 270);
+  color: oklch(0.92 0.005 260);
+}
+
+.tela-login__hero {
+  position: relative;
+  flex: 1;
+  display: none;
+  align-items: flex-end;
+  padding: 3rem;
+  background-position: center;
+  background-size: cover;
+}
+
+.tela-login__hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    oklch(0.12 0.015 270 / 0.7) 0%,
+    oklch(0.12 0.015 270 / 0.4) 100%
+  );
+}
+
+.tela-login__hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 34rem;
+}
+
+.tela-login__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.8rem;
+}
+
+.tela-login__brand span {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.tela-login__icon-box {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.85rem;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: oklch(0.55 0.22 290);
+  box-shadow: 0 14px 30px oklch(0.55 0.22 290 / 0.33);
+}
+
 .tela-login__hero-content h1 {
   font-family: "Space Grotesk", sans-serif;
   font-size: clamp(2rem, 2.4vw, 2.7rem);
