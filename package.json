@@ -1,20 +1,21 @@
 {
-  "name": "telalogin",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "name": "ww-telalogin",
+  "version": "1.0.0",
+  "description": "Elemento WeWeb de tela de login em Vue",
+  "main": "src/wwElement.vue",
+  "license": "MIT",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc && vite build",
-    "preview": "vite preview"
+    "serve": "npx http-server . -p 8080 -c-1",
+    "build": "echo \"Elemento Vue pronto para uso no WeWeb\"",
+    "lint": "eslint src --ext .vue,.js && eslint ww-config.js"
   },
   "dependencies": {
     "vue": "^3.3.4"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^4.2.3",
-    "typescript": "^5.0.2",
-    "vite": "^4.4.5",
-    "vue-tsc": "^1.8.5"
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "^9.33.0",
+    "http-server": "^14.1.1",
+    "prettier": "^3.3.3"
   }
 }
