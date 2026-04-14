@@ -1,21 +1,28 @@
 {
   "name": "ww-telalogin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datageekautomacao-lgtm/telalogin.git"
+  },
   "version": "1.0.0",
   "description": "Elemento WeWeb de tela de login em Vue",
-  "main": "src/wwElement.vue",
   "license": "MIT",
   "scripts": {
-    "serve": "npx http-server . -p 8080 -c-1",
-    "build": "echo \"Elemento Vue pronto para uso no WeWeb\"",
+    "build": "weweb build name=ww-telalogin type=wwobject",
+    "serve": "weweb serve port=8080",
+    "create-config": "weweb config",
     "lint": "eslint src --ext .vue,.js && eslint ww-config.js"
   },
   "dependencies": {
     "vue": "^3.3.4"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
-    "eslint-plugin-vue": "^9.33.0",
-    "http-server": "^14.1.1",
-    "prettier": "^3.3.3"
+    "@vue/eslint-config-prettier": "^6.0.0",
+    "@weweb/cli": "latest",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^7.7.0",
+    "eslint-plugin-prettier": "^3.1.4",
+    "eslint-plugin-vue": "7.0.0-beta.4",
+    "prettier": "^2.1.2"
   }
 }

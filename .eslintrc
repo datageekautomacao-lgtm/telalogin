@@ -1,18 +1,25 @@
 {
   "root": true,
   "env": {
-    "browser": true,
-    "es2021": true
+    "node": true
   },
-  "extends": ["eslint:recommended", "plugin:vue/vue3-recommended"],
-  "parserOptions": {
-    "ecmaVersion": "latest",
-    "sourceType": "module"
-  },
+  "extends": [
+    "plugin:vue/vue3-recommended",
+    "eslint:recommended",
+    "plugin:prettier/recommended",
+    "@vue/prettier"
+  ],
   "rules": {
-    "vue/multi-word-component-names": "off",
-    "vue/max-attributes-per-line": "off",
-    "vue/html-self-closing": "off",
-    "vue/singleline-html-element-content-newline": "off"
+    "semi": ["warn", "always"],
+    "quotes": ["warn", "single", { "avoidEscape": true }],
+    "no-console": "warn",
+    "vue/multi-word-component-names": "off"
+  },
+  "parserOptions": {
+    "parser": "babel-eslint"
+  },
+  "globals": {
+    "wwLib": "readonly",
+    "_": "readonly"
   }
 }
